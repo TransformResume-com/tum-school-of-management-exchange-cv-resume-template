@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/tum-school-of-management-exchange-cv-resume-template?ref=github)
 
-![TUM School of Management Exchange CV Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a26c44-976d-7499-9655-70f9339954dd/1797145759117.webp)
+![TUM School of Management Exchange CV Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a26c44-976d-7499-9655-70f9339954dd/1797453909877.webp)
 
 [Download the sample PDF](tum-school-of-management-exchange-cv-resume-template.pdf)
 
