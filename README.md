@@ -10,6 +10,14 @@
 
 A three-page CV with a photo box for students applying to exchange programmes and European universities. Gives a personal statement, education, work experience, achievements, IT skills and languages, with a date column on the left and places on the right.
 
+## Who this is for
+
+Students and graduates of TUM School of Management Exchange (TUM) writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+TUM School of Management Exchange resume template, TUM School of Management Exchange resume, TUM School of Management Exchange CV, TUM resume template, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
